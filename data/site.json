@@ -112,14 +112,14 @@
       "name_prefix": "我是",
       "name": "李小新",
       "intro": "一名热爱折腾的独立开发者，专注 AI、NAS 与轻量建站。",
-      "avatar": "",
+      "avatar": "/lxx/assets/images/portrait/portrait-hero.webp",
       "button_text": "联系我",
       "button_url": "#contact"
     },
     "about": {
       "title": "关于我",
       "body": "从一个写博客的人，到做工具给更多人用。相信简单的东西更有生命力，也相信每个人都应该拥有属于自己的网络角落。",
-      "image": ""
+      "image": "/lxx/assets/images/portrait/lixin-11.webp"
     },
     "timeline": [
       {
@@ -144,6 +144,6 @@
       "email": "825370356@qq.com",
       "note": "欢迎交流 AI、建站与一切有趣的想法。"
     },
-    "logo": ""
+    "logo": "/lxx/assets/images/logo/logo.png"
   }
 }
