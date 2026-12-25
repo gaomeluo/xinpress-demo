@@ -154,5 +154,17 @@
       "生活",
       "AI"
     ]
-  }
+  },
+  "custom_themes": [
+    {
+      "id": "midnight",
+      "name": "暗夜极简",
+      "desc": "深色背景 + 天蓝强调色，基于内置博客布局换肤",
+      "version": "1.0",
+      "files": [
+        "theme.css",
+        "theme.json"
+      ]
+    }
+  ]
 }
