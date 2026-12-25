@@ -1,7 +1,0 @@
-/* 演示站专属：右上角三套模板预览导航（仅 demo=true 构建时加载） */
-.demo-theme-nav{display:inline-flex;align-items:center;gap:2px;padding:3px 4px;background:var(--soft);border:1px solid var(--border);border-radius:9px;margin-left:4px}
-.demo-theme-nav .demo-theme-label{font-size:11px;font-weight:700;color:var(--muted);padding:0 7px;letter-spacing:.03em}
-.demo-theme-nav a{font-size:12px!important;font-weight:600;color:var(--muted)!important;padding:5px 10px;border-radius:6px;line-height:1.2}
-.demo-theme-nav a:hover{background:var(--surface);color:var(--accent)!important;text-decoration:none}
-.demo-theme-nav a.on{background:var(--accent);color:#fff!important}
-.demo-theme-nav.floating{position:fixed;top:14px;right:16px;z-index:999;background:rgba(255,255,255,.94);box-shadow:var(--shadow);backdrop-filter:blur(8px)}
