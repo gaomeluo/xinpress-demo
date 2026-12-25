@@ -250,9 +250,5 @@
         "title": "AI"
       }
     ]
-  },
-  "imageHost": {
-    "enabled": true,
-    "url": "https://img.inurl.link/api/paste-upload"
   }
 }
