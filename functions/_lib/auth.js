@@ -16,7 +16,7 @@ export const rand = (n = 16) => b64u(crypto.getRandomValues(new Uint8Array(n)));
 export async function hashPassword(password, salt) {
   const key = await crypto.subtle.importKey('raw', enc.encode(password), 'PBKDF2', false, ['deriveBits']);
   const bits = await crypto.subtle.deriveBits(
-    { name: 'PBKDF2', salt: unb64u(salt), iterations: 120000, hash: 'SHA-256' }, key, 256);
+    { name: 'PBKDF2', salt: unb64u(salt), iterations: 10000, hash: 'SHA-256' }, key, 256);
   return b64u(bits);
 }
 
