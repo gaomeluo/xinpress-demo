@@ -1,5 +1,5 @@
 {
-  "theme": "corporate",
+  "theme": "blog",
   "site": {
     "name": "新页 XinPress",
     "tagline": "免数据库 · 带后台 · 一键部署",
@@ -135,54 +135,19 @@
     ]
   },
   "landing": {
+    "header_cta": { "label": "墙外传送门", "url": "https://inurl.top/archives/mojie/" },
     "nav": [
-      {
-        "label": "首页",
-        "url": "/",
-        "blank": false
-      },
-      {
-        "label": "博客",
-        "url": "https://blog.gaomeluo.com/",
-        "blank": true
-      },
-      {
-        "label": "私密",
-        "url": "https://inurl.top/",
-        "blank": true
-      },
-      {
-        "label": "探索·发现",
-        "url": "https://inurl.link/",
-        "blank": true
-      },
-      {
-        "label": "聚合Token",
-        "url": "https://token.inurl.link/",
-        "blank": true
-      }
+      { "label": "首页", "url": "/", "blank": false },
+      { "label": "博客", "url": "https://blog.gaomeluo.com/", "blank": true },
+      { "label": "私密", "url": "https://inurl.top/", "blank": true },
+      { "label": "探索·发现", "url": "https://inurl.link/", "blank": true },
+      { "label": "聚合Token", "url": "https://token.inurl.link/", "blank": true }
     ],
     "social": [
-      {
-        "label": "Facebook",
-        "url": "https://www.facebook.com/gaomeluo",
-        "icon": "facebook"
-      },
-      {
-        "label": "GitHub",
-        "url": "https://github.com/gaomeluo",
-        "icon": "github"
-      },
-      {
-        "label": "X",
-        "url": "https://x.com/lixiaoxin_com",
-        "icon": "twitter"
-      },
-      {
-        "label": "LinkedIn",
-        "url": "https://www.linkedin.com/in/ilixin/",
-        "icon": "linkedin"
-      }
+      { "label": "Facebook", "url": "https://www.facebook.com/gaomeluo", "icon": "facebook" },
+      { "label": "GitHub", "url": "https://github.com/gaomeluo", "icon": "github" },
+      { "label": "X", "url": "https://x.com/lixiaoxin_com", "icon": "twitter" },
+      { "label": "LinkedIn", "url": "https://www.linkedin.com/in/ilixin/", "icon": "linkedin" }
     ],
     "hero": {
       "greeting": "大家好！",
@@ -190,8 +155,8 @@
       "name": "李小新",
       "intro": "光山居士，本名李新，90 后，河南光山人，国内资深 SEO、网络营销实战专家、阿里云社区版主、多平台专栏创作者、资深站长与电商运营顾问！",
       "avatar": "/lxx/assets/images/portrait/portrait-hero.webp",
-      "button_text": "联系我",
-      "button_url": "#contact"
+      "button_text": "我的百科",
+      "button_url": "https://www.baike.com/wikiid/320094457541937339"
     },
     "about": {
       "title": "关于我",
