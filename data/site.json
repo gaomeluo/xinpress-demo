@@ -135,19 +135,58 @@
     ]
   },
   "landing": {
-    "header_cta": { "label": "墙外传送门", "url": "https://inurl.top/archives/mojie/" },
+    "header_cta": {
+      "label": "墙外传送门",
+      "url": "https://inurl.top/archives/mojie/"
+    },
     "nav": [
-      { "label": "首页", "url": "/", "blank": false },
-      { "label": "博客", "url": "https://blog.gaomeluo.com/", "blank": true },
-      { "label": "私密", "url": "https://inurl.top/", "blank": true },
-      { "label": "探索·发现", "url": "https://inurl.link/", "blank": true },
-      { "label": "聚合Token", "url": "https://token.inurl.link/", "blank": true }
+      {
+        "label": "首页",
+        "url": "/",
+        "blank": false
+      },
+      {
+        "label": "博客",
+        "url": "https://blog.gaomeluo.com/",
+        "blank": true
+      },
+      {
+        "label": "私密",
+        "url": "https://inurl.top/",
+        "blank": true
+      },
+      {
+        "label": "探索·发现",
+        "url": "https://inurl.link/",
+        "blank": true
+      },
+      {
+        "label": "聚合Token",
+        "url": "https://token.inurl.link/",
+        "blank": true
+      }
     ],
     "social": [
-      { "label": "Facebook", "url": "https://www.facebook.com/gaomeluo", "icon": "facebook" },
-      { "label": "GitHub", "url": "https://github.com/gaomeluo", "icon": "github" },
-      { "label": "X", "url": "https://x.com/lixiaoxin_com", "icon": "twitter" },
-      { "label": "LinkedIn", "url": "https://www.linkedin.com/in/ilixin/", "icon": "linkedin" }
+      {
+        "label": "Facebook",
+        "url": "https://www.facebook.com/gaomeluo",
+        "icon": "facebook"
+      },
+      {
+        "label": "GitHub",
+        "url": "https://github.com/gaomeluo",
+        "icon": "github"
+      },
+      {
+        "label": "X",
+        "url": "https://x.com/lixiaoxin_com",
+        "icon": "twitter"
+      },
+      {
+        "label": "LinkedIn",
+        "url": "https://www.linkedin.com/in/ilixin/",
+        "icon": "linkedin"
+      }
     ],
     "hero": {
       "greeting": "大家好！",
@@ -211,5 +250,9 @@
         "title": "AI"
       }
     ]
+  },
+  "imageHost": {
+    "enabled": true,
+    "url": "https://img.inurl.link/api/paste-upload"
   }
 }
