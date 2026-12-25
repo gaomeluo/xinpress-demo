@@ -1098,7 +1098,7 @@ async function viewSite() {
     </div>
     ${navPanel('main', '顶部导航栏 · 企业官网 / 个人博客', d.nav)}
     ${navPanel('landing', '顶部导航栏 · 单页落地', d.landing?.nav)}
-    <div class="panel"><h2>文章评论区（Giscus · 与 blog.gaomeluo.com 一致）</h2>
+    <div class="panel"><h2>文章评论区（Giscus · GitHub Discussions 驱动）</h2>
       <p class="muted" style="margin:0 0 12px">基于 GitHub Discussions 的免费评论系统，无需数据库。留空则关闭评论；客户可换成自己的仓库与 Discussion 分类。</p>
       <label class="nav-blank" style="display:inline-flex;margin-bottom:10px"><input type="checkbox" data-k="comments.enabled" ${d.comments?.enabled ? 'checked' : ''}> 启用文章评论</label>
       ${field('comments.repo', 'GitHub 仓库（owner/repo）', d.comments?.repo)}

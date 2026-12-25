@@ -12,7 +12,7 @@
 <!-- CSS ============================================ --><!-- Vendor CSS -->
 <link rel="stylesheet" href="/lxx/assets/css/vendor/bootstrap.min.css?v=20261225l" />
 <!-- Minify Version -->
-<link rel="preload" as="image" href="{{ .Site.Data.site.landing.hero.avatar | default "/lxx/assets/images/portrait/portrait-hero.webp" }}">
+<link rel="preload" as="image" href="{{ .Site.Data.site.landing.hero.avatar | default "/images/xinpress-avatar.svg" }}">
 <link rel="stylesheet" href="/lxx/assets/css/style.css?v=20261225l">
 <style>
 html,body{overflow-x:hidden!important}
@@ -142,7 +142,7 @@ img{max-width:100%!important;height:auto}
       <div class="hero-shape hero-top-shape"><span></span><span></span><span></span></div>
       <div class="hero-shape hero-bottom-shape"><span></span><span></span><span></span></div>
       <div class="hero-portrait">
-        <div class="image"><img class="img-fluid" src="{{ .Site.Data.site.landing.hero.avatar | default "/lxx/assets/images/portrait/portrait-hero.webp" }}" alt="{{ .Site.Data.site.landing.hero.name }}" fetchpriority="high" decoding="async">
+        <div class="image"><img class="img-fluid" src="{{ .Site.Data.site.landing.hero.avatar | default "/images/xinpress-avatar.svg" }}" alt="{{ .Site.Data.site.landing.hero.name }}" fetchpriority="high" decoding="async">
           <div class="image-half-round-shape"></div>
         </div>
         <div class="social-link" aria-label="社交媒体">
@@ -165,7 +165,7 @@ img{max-width:100%!important;height:auto}
         <div class="video-info-display-wrapper">
           <div class="row align-items-center">
             <div class="col-xl-5 col-lg-6 col-md-6 col-sm-8 col-10 offset-1 offset-sm-2 offset-md-3 offset-lg-0">
-              <div class="video-card"><img src="{{ .Site.Data.site.landing.about.image | default "/lxx/assets/images/portrait/lixin-11.webp" }}" alt="{{ .Site.Data.site.landing.hero.name }}" loading="lazy" decoding="async"></div>
+              <div class="video-card"><img src="{{ .Site.Data.site.landing.about.image | default "/images/default-cover.svg" }}" alt="{{ .Site.Data.site.landing.hero.name }}" loading="lazy" decoding="async"></div>
             </div>
             <div class="col-xl-6 col-lg-6 col-md-8 offset-md-2 offset-lg-0 offset-xl-1">
               <div class="video-info-content">
