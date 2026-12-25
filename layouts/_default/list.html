@@ -1,0 +1,20 @@
+{{ define "main" }}
+<div class="container list-wrap">
+  <h1 class="page-title">{{ .Title }}</h1>
+  <div class="post-list">
+    {{ range .Paginator.Pages }}
+    <article class="post-item">
+      <h2 class="post-title"><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
+      <div class="meta"><time>{{ .Date.Format "2006-01-02" }}</time>
+        {{ range .Params.categories }}<span class="tag">{{ . }}</span>{{ end }}
+        {{ range .Params.tags }}<span class="tag muted">{{ . }}</span>{{ end }}
+      </div>
+      {{ with .Params.cover }}<img class="cover" src="{{ . }}" alt="">{{ end }}
+      <p class="excerpt">{{ .Summary | plainify | truncate 140 }}</p>
+      <a class="more" href="{{ .RelPermalink }}">阅读全文 →</a>
+    </article>
+    {{ else }}<p class="muted">暂无内容。</p>{{ end }}
+  </div>
+  {{ template "_internal/pagination.html" . }}
+</div>
+{{ end }}

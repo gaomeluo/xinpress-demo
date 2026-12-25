@@ -1,0 +1,34 @@
+baseURL = "https://example.pages.dev/"
+languageCode = "zh-CN"
+title = "新页 XinPress"
+defaultContentLanguage = "zh"
+summaryLength = 100
+enableRobotsTXT = true
+
+[params]
+  description = "新页 XinPress · 免数据库、带后台编辑的静态站"
+
+[permalinks]
+  posts = "/archives/:slug/"
+  pages = "/:slug/"
+
+[taxonomies]
+  category = "categories"
+  tag = "tags"
+
+[pagination]
+  pagerSize = 12
+
+[outputs]
+  home = ["HTML", "RSS"]
+  section = ["HTML", "RSS"]
+  taxonomy = ["HTML", "RSS"]
+  term = ["HTML", "RSS"]
+
+[markup]
+  [markup.goldmark.renderer]
+    unsafe = true
+  [markup.highlight]
+    noClasses = false
+    guessSyntax = true
+    style = "github"

@@ -1,0 +1,4 @@
+{{ define "main" }}
+{{- $theme := .Site.Data.site.theme | default "corporate" -}}
+{{ partial (printf "themes/%s/home.html" $theme) . }}
+{{ end }}

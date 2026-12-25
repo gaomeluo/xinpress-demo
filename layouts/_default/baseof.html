@@ -1,0 +1,22 @@
+{{- $theme := .Site.Data.site.theme | default "corporate" -}}
+{{- $cfg := .Site.Data.site -}}
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="{{ $theme }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ if .IsHome }}{{ $cfg.site.name }}{{ else }}{{ .Title }} · {{ $cfg.site.name }}{{ end }}</title>
+  <meta name="description" content="{{ if .Description }}{{ .Description }}{{ else }}{{ $cfg.site.description }}{{ end }}">
+  <link rel="stylesheet" href="/css/base.css">
+  <link rel="stylesheet" href="/css/theme-{{ $theme }}.css">
+  {{ with $cfg.site.favicon }}<link rel="icon" href="{{ . }}">{{ end }}
+  <link rel="alternate" type="application/rss+xml" href="/index.xml" title="{{ $cfg.site.name }}">
+</head>
+<body>
+  {{ partial (printf "themes/%s/header.html" $theme) . }}
+  <main>
+    {{ block "main" . }}{{ end }}
+  </main>
+  {{ partial (printf "themes/%s/footer.html" $theme) . }}
+</body>
+</html>
